@@ -1562,9 +1562,6 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
 
 </style><style>#research.block:not([hidden]){display:flex;justify-content:center;padding:16px 0;gap:clamp(11px,2.1vh,24px);--sea:#087672;--navy:#102844;--accent:#1959d1;--soft:#e7eff8}
 #research .rsHeading,#research .rsOther,#research .rsTrack,#research .rsAction{display:flex;align-items:center;justify-content:space-between;gap:14px}
-#research .rsGrant,.rsOther>div>span{font-size:clamp(13px,1vw,16px);color:var(--sea);font-weight:600;letter-spacing:.04em}
-#research .rsGrant span{font-weight:400;letter-spacing:0}
-#research .rsHeading h2{font-size:clamp(24px,min(2.25vw,4.1vh),38px);line-height:1.32;color:var(--navy);margin:6px 0 0}
 #rsReplay{color:#456082;font-size:14px;padding:9px 0 9px 10px;white-space:nowrap}
 #research .rsBody{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(345px,1fr);background:#f3f7fb;border-radius:16px;overflow:hidden;min-height:clamp(356px,51dvh,590px)}
 #rsScene{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,#e1eff8,#f7fbfd 55%,#d6eaf0)}
@@ -1598,10 +1595,6 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
 #rsChapters button:before,#rsChapters button:after{content:'';position:absolute;height:4px;border-radius:2px;left:0;top:0;width:100%;background:#dce5ef}
 #rsChapters button:after{width:var(--progress,0%);background:var(--accent)}
 #rsChapters button[aria-current],#rsChapters button:hover{color:var(--accent);font-weight:600}
-#research .rsOther{padding-top:clamp(10px,1.7vh,20px);border-top:1px solid #d8e2ef}
-.rsOther>div{display:flex;flex-direction:column;gap:2px}
-.rsOther strong{font-size:clamp(16px,1.4vw,21px);color:var(--navy);font-weight:600}
-.rsOther p{font-size:15px;color:#48607e}
 #research #tourStart{color:var(--sea)}
 #research button:focus-visible{outline:3px solid #ea9633;outline-offset:2px}
 @media(max-width:1050px){.rsOther p{display:none}.rsCopy{padding:18px}#research .rsBody{grid-template-columns:1.5fr minmax(310px,1fr)}}
@@ -1612,10 +1605,6 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
  #rsScene{height:clamp(216px,34dvh,350px);border-radius:12px 12px 0 0}
  .rsCopy{border-radius:0 0 12px 12px;padding:14px 17px;gap:7px}
  #rsStep{font-size:13px}#research #rsText{font-size:15px;line-height:1.6}
- #research .rsHeading h2{font-size:clamp(18px,4.5vw,23px);margin-top:3px}
- #research .rsGrant span{display:none}
- #research .rsHeading{align-items:start;position:relative;display:block}
- #rsReplay{position:absolute;right:0;top:-10px;font-size:13px}
  #research #rsTitle{font-size:20px}
  #rsLegend{top:8px;left:8px;padding:3px 7px;font-size:11px}
  #rsMarkers span{font-size:12px;padding:3px 6px}
@@ -1624,7 +1613,6 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
  #rsEvidence .rsStat{padding-top:7px}
  #research #rsNext{font-size:14px;padding:7px 12px}
  #research #tourStart{font-size:14px}
- .rsOther strong{font-size:15px}
 }
 #research #rsTitle{text-wrap:balance}
 @media(min-width:821px) and (min-height:741px){
@@ -1637,18 +1625,7 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
  .rsCopy{padding-block:11px}
  #rsStep{display:none}
  #research #rsText{font-size:14px}
- .rsOther>div>span{font-size:12px}
 }
-#research .rsOther{gap:0}
-#research .rsOther button{display:grid;grid-template-columns:1fr auto;text-align:left;flex:1;gap:3px 8px;padding:0 22px;background:none;align-items:center;line-height:1.42}
-#research .rsOther button:first-child{border-right:1px solid #c9d9e6;padding-left:0}
-#research .rsOther button:last-child{padding-right:0}
-.rsOther button span{font-size:13px;color:#526781}
-.rsOther button strong{grid-column:1}
-.rsOther button:after{content:'→';grid-column:2;grid-row:1/3;color:var(--accent);font-size:22px}
-.rsOther button[aria-pressed=true]:after{content:'●';font-size:14px;color:var(--sea)}
-.rsOther button[aria-pressed=true] strong{color:var(--sea)}
-.rsOther button:hover strong{text-decoration:underline}
 #rsChapters button[hidden],#research #tourStart[hidden]{display:none}
 #rsDiagram{position:absolute;inset:0;background:linear-gradient(155deg,#eef6fa,#e4f1f5);color:var(--navy);display:grid;place-items:center;padding:34px 3% 4px}
 #rsDiagram:empty{display:none}
@@ -1659,13 +1636,126 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
 #rsDiagram .curve{fill:none;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
 #rsDiagram .guide{stroke:#486481;stroke-width:1.5;stroke-dasharray:6 5;fill:none}
 @media(max-width:820px){
- #research .rsOther button{padding:0 8px;display:flex;flex-direction:column;align-items:start;gap:2px}
- #research .rsOther button:after{display:none}
- #research .rsOther button span{font-size:11px}
- #research .rsOther button strong{font-size:clamp(12px,3.6vw,16px)}
  #rsDiagram{padding:22px 1% 0}#rsDiagram svg{font-size:20px}#rsDiagram .label{font-size:19px}
 }
 #rsScene:has(#rsDiagram:not(:empty)) #rsMarkers{display:none}
+.rsFunding,.rsModels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rsFunding button{display:flex;flex-direction:column;align-items:start;gap:4px;text-align:left;padding:0 0 9px;border-bottom:3px solid #ccdae6;line-height:1.35;color:var(--navy)}
+.rsFunding button:first-child{grid-column:span 2}
+.rsFunding button[aria-pressed=true]{border-color:var(--accent)}
+.rsFunding button b{font-size:clamp(13px,1.1vw,17px);color:var(--sea);font-weight:650}
+.rsFunding button strong{font-size:clamp(18px,1.55vw,26px);font-weight:650}
+.rsFunding button:hover strong,.rsModels button:hover h3{color:var(--accent)}
+.rsModels article{border:1px solid #d4e0ed;background:#fff;border-radius:11px;display:flex;align-items:center;gap:10px;position:relative;overflow:hidden;padding:7px 8px}
+.rsModels article.current{border-color:#81a9ee;background:#f1f7ff}
+#research .rsModels .cover{aspect-ratio:auto;width:31%;align-self:stretch;flex:none;border-radius:6px;background:#ebf3f9}
+.rsModels button[data-act]{display:block;text-align:left;color:var(--sea);font-weight:600;font-size:13px;line-height:1.4}
+#research .rsModels h3{color:var(--navy);font-size:clamp(16px,1.25vw,21px);margin:1px 0;font-weight:650}
+.rsModels span{font-size:13px;color:#445c75;line-height:1.5;display:block}
+.rsModels .rsOpen{position:absolute;top:4px;right:7px;font-size:13px;line-height:1.5;color:var(--accent);padding:3px}
+#research.block:not([hidden]){gap:clamp(9px,1.4vh,17px);padding:8px 0}
+#research .rsBody{min-height:clamp(322px,48dvh,540px)}
+#research .rsCopy{gap:clamp(8px,1.3vh,14px);padding:clamp(16px,1.5vw,26px)}
+#rsEvidence .rsLink{color:var(--accent);font-size:14px;text-align:left;border-bottom:1px solid #b3c9e5;line-height:1.8}
+#rsMarkers span.tooth{background:#934209}
+#rsMarkers span.tooth:before{background:#ffae26}
+#rsReplay{padding:5px}
+@media(max-width:1140px){
+ .rsFunding,.rsModels{gap:8px}.rsFunding button strong{font-size:17px}
+ .rsModels span{display:none}.rsModels article{gap:7px;padding:6px}
+ #research .rsModels h3{font-size:15px}
+ .rsModels button[data-act],.rsModels .rsOpen{font-size:12px}
+}
+@media(min-width:821px) and (max-height:760px){
+ #research.block:not([hidden]){gap:8px;padding:5px 0}
+ .rsFunding button{gap:2px;padding-bottom:4px}.rsFunding button strong{font-size:17px}
+ .rsModels article{padding-block:4px}.rsModels span{display:none}
+ #research .rsBody{min-height:300px}
+ #research .rsCopy{padding-block:10px;gap:6px}
+ #research #rsText{font-size:14px;line-height:1.6}
+ #rsEvidence .rsPick{margin-bottom:4px}
+}
+@media(max-width:820px){
+ #research .rsBody{min-height:0}
+ #research .rsCopy{padding:11px 14px;gap:7px}
+ .rsFunding,.rsModels{gap:5px}
+ .rsFunding button{padding-bottom:5px;gap:3px;border-width:2px}
+ .rsFunding button b{font-size:clamp(10px,2.8vw,14px)}
+ .rsFunding button strong{font-size:clamp(12px,3.45vw,17px);text-wrap:balance}
+ .rsModels article{padding:4px;gap:3px;display:flex;flex-direction:column;align-items:stretch}
+ #research .rsModels .cover{width:100%;height:clamp(36px,5.7dvh,70px)}
+ .rsModels button[data-act]{font-size:11px;width:100%;text-align:center}
+ .rsModels .rsOpen{font-size:0;top:3px;right:3px}
+ .rsModels .rsOpen:after{content:'↗';font-size:13px}
+ #research .rsModels h3{font-size:clamp(11px,3.2vw,15px);line-height:1.35}
+ #rsReplay{font-size:12px;padding:0}
+ #rsChapters button{font-size:12px}
+ #rsEvidence .rsLink{font-size:13px}
+}
+#rsMore[hidden],#research .rsModels article[hidden],#research .rsMethods[hidden]{display:none}
+#research .rsFunding{grid-template-columns:1.55fr 1fr;gap:20px}
+#research .rsFunding button{position:relative;grid-column:auto;align-self:stretch;padding-right:6px}
+#research .rsFunding button span{position:absolute;right:2px;top:1px;font-size:13px;color:#426383}
+.rsFunding button span:after{content:'';display:inline-block;vertical-align:3px;margin-left:7px;width:7px;height:7px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
+.rsFunding button[aria-expanded=true] span:after{transform:rotate(225deg);vertical-align:0}
+#rsMore .rsModels{grid-template-columns:repeat(2,minmax(0,1fr))}
+#rsMore.river:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#rsMore.river .rsModels{display:block}
+#rsMore .rsModels article{height:100%}
+.rsMethods{display:flex;justify-content:space-evenly;align-items:center;gap:10px}
+.rsMethods button{font-size:14px;text-align:left;color:var(--accent);font-weight:550}
+.rsMethods button:hover{text-decoration:underline}
+#rsChapters{gap:16px}
+#rsChapters button{font-size:16px;font-weight:600;color:#28476b}
+#rsChapters button[aria-current]{color:var(--accent)}
+#rsChapters button small{font-size:14px;margin-left:12px;font-weight:400}
+#research:has(#rsMore[hidden]) .rsBody{min-height:clamp(350px,54dvh,640px)}
+#research:has(#rsMore[hidden]) .rsCopy{padding-inline:clamp(16px,2.1vw,34px);gap:clamp(8px,1.8vh,21px)}
+@media(min-width:821px) and (max-height:760px){
+ #research:has(#rsMore[hidden]) .rsBody{min-height:325px}
+ #research:has(#rsMore[hidden]) .rsCopy{gap:10px}
+}
+@media(max-width:1000px){
+ #rsChapters button small{display:none}
+ #research .rsFunding button strong{font-size:16px}
+}
+@media(max-width:820px){
+ #research .rsFunding{grid-template-columns:1.72fr 1fr;gap:10px}
+ #research .rsFunding button strong{font-size:clamp(12px,3.55vw,16px)}
+ #research .rsFunding button span{font-size:0}
+ #research .rsFunding button span:after{width:6px;height:6px;vertical-align:-7px}
+ #research:has(#rsMore[hidden]) .rsBody{min-height:0}
+ #research:has(#rsMore[hidden]) .rsCopy{gap:8px;padding:13px 14px}
+ #research:has(#rsMore[hidden]) #rsScene{height:clamp(195px,33dvh,340px)}
+ #rsMore .rsModels{gap:8px}
+ #rsMore.river{gap:12px}
+ #rsMore .rsModels article{flex-direction:row;align-items:center;gap:4px}
+ #research #rsMore .cover{width:40%;height:auto}
+ #rsMore .rsModels button[data-act]{text-align:left}
+ #rsMore .rsModels h3{font-size:12px;text-align:left}
+ #rsMore .rsModels .rsOpen{display:none}
+ .rsMethods{display:grid;gap:3px;justify-content:start}
+ .rsMethods button{padding-block:2px;font-size:13px}
+ #rsChapters{gap:8px}#rsChapters button{font-size:13px}
+ #rsReplay{font-size:0}#rsReplay:before{content:'↻';font-size:21px}
+}
+
+#rsMore[hidden]{display:none}
+@media(max-width:820px) and (max-height:780px){
+ #research:has(#rsMore[hidden]) #rsScene{height:29dvh}
+ #research #rsScene{height:24dvh}
+ #research.block:not([hidden]){gap:7px}
+ #research #rsText{line-height:1.5;font-size:13px}
+ #research .rsCopy,#research:has(#rsMore[hidden]) .rsCopy{padding:9px 12px;gap:6px}
+ #research #rsTitle{font-size:18px}
+ #rsEvidence{font-size:13px}
+}
+@media(min-width:821px) and (max-height:725px){
+ #research .rsModels .cover{max-height:63px}
+ #research .rsModels article{max-height:72px}
+ #research .rsBody{min-height:285px}
+ #research #rsTitle{font-size:20px}
+}
 </style></head>
 <body>
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -1712,10 +1802,13 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
 <details><summary>同一个把手，两个坐标系</summary><p>移动相机时，同一把手在相机坐标系中的位置会变。把不同视角的观测放到同一个场景坐标系中，才能比较它们在空间中的位置。</p><p>我在追踪论文第 3.2 节中从 RGB-D 到场景点云的过程。下一步，我想把同一把手点变换到机器人基座坐标系，测量多视角定位偏差。</p></details>
 <a class="more" href="https://openaccess.thecvf.com/content/ICCV2025/html/Su_OVA-Fields_Weakly_Supervised_Open-Vocabulary_Affordance_Fields_for_Robot_Operational_Part_ICCV_2025_paper.html" target="_blank" rel="noopener">ICCV 2025 原文<svg><use href="#up"/></svg></a></article>
 </div></section>
-<section class="wrap block" id="research"><div class="rsHeading">
- <div><div class="rsGrant">国家重点研发计划 · 课题三　<span>长大线形交通基础设施应急抢修与快速保通关键技术</span></div>
- <h2>临河铁路抢修，怎样托住轨道、守住墙脚？</h2></div>
- <button id="rsReplay" aria-label="从列车驶入开始重播">↻　重播</button>
+<section class="wrap block" id="research"><div class="rsFunding">
+ <button aria-controls="rsMore" aria-expanded="false" data-project="0"><b>国家重点研发计划 · 课题三</b><strong>长大线形交通基础设施应急抢修与快速保通关键技术</strong><span>展开</span></button>
+ <button aria-controls="rsMore" aria-expanded="false" data-project="5" title="高原山区公路水毁恢复重建关键技术研究及应用"><b>四川省交通科技项目</b><strong>临河路基水毁与防冲设计</strong><span>展开</span></button>
+</div>
+<div id="rsMore" hidden>
+ <div class="rsModels"><article><button class="cover" data-open="wall" aria-haspopup="dialog" aria-label="打开装配式扶壁挡墙模型"><img loading="lazy" data-defer="assets/wall-34de1891bf4d.webp" alt="构件拆解与 16 组混凝土用量和侧移散点图"></button><div><button data-act="0">01 结构本体<h3>装配式扶壁挡墙</h3></button><span>每段节省 0.88 m³ 混凝土</span></div><button class="rsOpen" data-open="wall" aria-haspopup="dialog" aria-label="查看装配式扶壁挡墙模型">模型 ↗</button></article><article><button class="cover" data-open="rail" aria-haspopup="dialog" aria-label="打开路肩与道床沉降模型"><img loading="lazy" data-defer="assets/rail-7d91c5d73f5a.webp" alt="近墙加载面与六档路肩的道床附加沉降曲线"></button><div><button data-act="4">02 结构上部<h3>路肩与道床沉降</h3></button><span>路肩宽 2 m，沉降 6.91 mm</span></div><button class="rsOpen" data-open="rail" aria-haspopup="dialog" aria-label="查看路肩与道床沉降模型">模型 ↗</button></article><article><button class="cover" data-open="water" aria-haspopup="dialog" aria-label="打开墙脚防冲设计模型"><img loading="lazy" data-defer="assets/water-edd7036d1b0a.webp" alt="约 200 秒无齿冲刷、1.8 m 齿流速剖面与不同防冲深度的板下净流失量"></button><div><button data-act="5">03 结构下部<h3>墙脚防冲设计</h3></button><span>防冲总深 1.8 m，裕量 0.19 m</span></div><button class="rsOpen" data-open="water" aria-haspopup="dialog" aria-label="查看墙脚防冲设计模型">模型 ↗</button></article></div>
+ <div class="rsMethods"><button data-design="5">播放冲刷与加齿 →</button><button data-design="6">水槽验证与板下剖面 →</button><button data-design="9">五档齿深比选 →</button></div>
 </div>
 <div class="rsBody">
  <div id="rsScene" role="img" aria-label="从运行中的列车沿路基转至挡墙，再看预制构件和受荷断面">
@@ -1732,14 +1825,15 @@ h1{font-size:clamp(47px,min(4.7vw,8dvh),78px)}
 </div>
 <div class="rsTrack">
  <button id="rsPlay" aria-label="暂停讲解"></button>
- <div id="rsChapters" role="group" aria-label="科研项目讲解章节"></div>
-</div>
-<div class="rsOther">
- <button data-act="0"><span>国家重点研发计划 · 课题三</span><strong>挡墙拼装与道床沉降</strong></button>
- <button data-act="5"><span>四川省交通科技项目</span><strong>临河路基水毁与防冲设计</strong></button>
+ <div id="rsChapters" role="group" aria-label="科研项目讲解章节">
+  <button data-phase="0">结构本体<small>挡墙拼装与验算</small></button>
+  <button data-phase="4">结构上部<small>路肩与道床沉降</small></button>
+  <button data-phase="5">结构下部<small>墙脚冲刷与防护</small></button>
+ </div>
+ <button id="rsReplay" aria-label="从列车驶入开始重播">↻ 重播</button>
 </div>
 <button id="tourStart" hidden></button>
-<div hidden class="rsSources"><article><h3>装配式扶壁挡墙</h3><button class="cover" data-open="wall"><img loading="lazy" data-defer="assets/wall-34de1891bf4d.webp" alt="构件拆解与 16 组混凝土用量和侧移散点图"></button></article><article><h3>路肩宽度与道床沉降</h3><button class="cover" data-open="rail"><img loading="lazy" data-defer="assets/rail-7d91c5d73f5a.webp" alt="近墙加载面与六档路肩的道床附加沉降曲线"></button></article><article><h3>临河路基防冲</h3><button class="cover" data-open="water"><img loading="lazy" data-defer="assets/water-edd7036d1b0a.webp" alt="约 200 秒无齿冲刷、1.8 m 齿流速剖面与不同防冲深度的板下净流失量"></button></article></div></section>
+</section>
 <section id="tools" class="wrap block">
 <h2>科研自动化与工具开发 <small>Research automation</small></h2>
 <p class="ownership">我围绕冲刷数据批处理与过渡段六面体网格重建开发了两套插件，独立设计空间裁剪规则、几何分区映射与拓扑核验流程，借助 AI 加速编码并用工程算例完成闭环校验。</p>
@@ -3174,22 +3268,53 @@ const copy=[
  ['构件拼装','三列六层，怎样连成一面墙？','18 块预制面板坐落在 3 块底板上。相邻面板通过企口搭接，每列 3 根竖向筋贯穿各层，在墙顶和底板底面锚固。','验算墙踵','拆开看接缝','构件分解与拼合'],
  ['墙踵验算','墙踵能缩短多少？','我先比较 16 组尺寸，再把墙后的底板从 1.8 m 缩到 1.5 m。每段少用 0.88 m³ 混凝土，在 91 kPa 等效静载下，墙顶侧移仍低于 60 mm 限值。','检查道床','查看分级验算','墙踵宽度比选'],
  ['道床沉降','墙体达标，道床呢？','路肩宽 0.8 m 时，墙顶侧移达标，道床附加沉降却达 9.43 mm。按 250–350 km/h 线路的 7 mm 目标，我比较了六档路肩宽度，2 m 首次达标。','沿墙看冲刷','查看六档曲线','路肩与道床断面'],
- ['临河水毁','墙脚的土是怎么流失的？','从道床沿墙往下看。洪水贴着墙脚流过，带走河床泥沙。冲坑逐渐向底板下方扩展，路基便可能失去支承。要判断墙脚该埋多深，我先用水槽试验检验水流模型。','看水槽验证','完整模型导览','临河铁路 · 墙脚掏蚀示意'],
+ ['临河水毁','水是怎么掏空墙脚的？','沿道床往下看，洪水在墙前冲出深坑，继而掏走底板下的土。无齿模型中，来流速度为 4 m/s，200 秒时板下已净流失 5.66 m³。怎么截断这条掏蚀路径？','加设防冲齿','完整模型导览','临河路基 · 无齿墙脚掏蚀示意'],
  ['水槽验证','模型算出的水位准吗？','我用 FLOW-3D 复现 A3 弯道水槽试验，沿水流方向逐一对照 14 个断面的水面高程。水位变化吻合后，再把视线移到水面以下，追踪泥沙去向。','看河床变化','逐断面对照','A3 弯道水槽 · 水面高程'],
  ['坡脚冲刷','水流把泥沙搬到了哪里？','我先去掉挡墙，观察直道边坡。40 秒后，两侧坡面受冲，河床中部形成两条淤积带。把挡墙加回来，水流还会沿着底板往里掏吗？','看板下失土','查看三维床面','无支护直道 · 中剖面'],
  ['板下掏蚀','外面有冲坑，板下还剩多少土？','在 4 m/s 来流下，我跟踪了无齿挡墙底板下的失土过程。到 200 秒，临水侧板底已经悬空，板下净流失量约有 64% 发生在最后 50 秒。','比较防冲齿','查看冲刷时程','无齿挡墙 · 支承横剖面'],
- ['防冲设计','防冲齿需要伸到多深？','在底板临水侧向下加一道齿。总深 1.4 m 和 1.8 m 时，板下均未检出净流失。前者齿底比坑底高 0.10 m，后者低 0.19 m，因此本算例选用 1.8 m。','重看全程','查看五档模型','防冲齿 · 总深含底板厚度']
+ ['防冲设计','防冲齿要伸多深？','我在临水板缘向下加设防冲齿，比较五档总深。齿前仍会形成冲坑，关键是板下能否保住土，以及齿底能否伸到坑底以下。','回看整体','查看五档模型','墙脚防冲示意 · 总深含底板'],
+ ['整体设计','从道床到河床，一面墙的三处设计','我先比选挡墙尺寸，把墙踵缩至 1.5 m。再向上看，路肩拓至 2 m 后，道床附加沉降降到 6.91 mm。沿墙往下，防冲总深取 1.8 m 时，齿底低于局部坑底 0.19 m。','重看全程','查看防冲模型','临河铁路 · 结构设计总览']
 ];
 const hydro={"cs":[["CS1",8.99,35.0,35.06,0.59],["CS2",9.5,34.5,34.89,3.96],["CS3",10.0,34.01,33.91,-0.96],["CS4",10.72,33.28,33.71,4.3],["CS5",11.38,32.62,33.47,8.58],["CS6",12.04,31.96,33.13,11.7],["CS7",12.7,31.3,31.71,4.16],["CS8",13.36,30.64,31.26,6.24],["CS9",14.02,29.97,30.84,8.63],["CS10",14.68,29.31,29.68,3.64],["CS11",15.34,28.65,29.18,5.27],["CS12",16.0,27.99,28.68,6.84],["CS13",16.5,27.5,28.16,6.56],["CS14",17.0,27.0,27.21,2.03]],"profile":[[0.125,4.8945,4.2517],[0.175,5.0181,4.2262],[0.225,4.7723,4.1686],[0.275,4.8447,4.1442],[0.325,4.7832,4.1426],[0.375,4.6782,4.0983],[0.425,4.5708,4.1087],[0.475,4.5371,4.0584],[0.525,4.4722,4.0185],[0.575,4.522,3.9595],[0.625,4.4536,3.9698],[0.675,4.3217,3.9049],[0.725,4.2921,3.8979],[0.775,4.2281,3.849],[0.825,4.1798,3.8463],[0.875,4.1284,3.8337],[0.925,4.1347,3.798],[0.975,4.0271,3.7292],[1.025,3.9715,3.7055],[1.075,3.945,3.6885],[1.125,3.8803,3.6348],[1.175,3.8589,3.6202],[1.225,3.7949,3.5674],[1.275,3.725,3.55],[1.325,3.6718,3.5047],[1.375,3.6269,3.5477],[1.425,3.5793,3.4891],[1.475,3.5912,3.494],[1.525,3.4708,3.4083],[1.575,3.4729,3.3878],[1.625,3.3707,3.3608],[1.675,3.347,3.3166],[1.725,3.2723,3.2686],[1.775,3.2568,3.2989],[1.825,3.1707,3.2109],[1.875,3.1916,3.2419],[1.925,3.1445,3.1978],[1.975,3.104,3.1452],[2.025,2.9725,3.0694],[2.075,2.9224,3.0534],[2.125,2.9363,3.0719],[2.175,2.8207,3.0111],[2.225,2.7712,2.9649],[2.275,2.7293,2.9904],[2.325,2.6784,2.9337],[2.375,2.6226,2.8696],[2.425,2.5745,2.8505],[2.475,2.5299,2.84],[2.525,2.4716,2.7665],[2.575,2.4214,2.7557],[2.625,2.3807,2.7446],[2.675,2.3211,2.6641],[2.725,2.3275,2.6776],[2.775,2.2208,2.6124],[2.825,2.1794,2.5877],[2.875,2.1207,2.5596],[2.925,2.0791,2.537],[2.975,2.0364,2.492],[3.025,1.9967,2.4669],[3.075,2.0042,2.4381],[3.125,1.9964,2.4056],[3.175,1.9966,2.3664],[3.225,2.0043,2.3388],[3.275,2.0693,2.3322],[3.325,2.0018,2.2978],[3.375,2.0,2.25],[3.425,1.9977,2.2198],[3.475,1.9966,2.1666],[3.525,2.0043,2.1889],[3.575,2.0042,2.1384],[3.625,2.0041,2.0922],[3.675,2.0042,2.0913],[3.725,2.0043,2.0391],[3.775,1.9989,2.0012],[3.825,2.0002,1.9997],[3.875,2.0002,1.9997],[3.925,2.0002,1.9997],[3.975,2.0003,1.9997],[4.025,2.0003,1.9997],[4.075,2.0003,1.9997],[4.125,2.0002,1.9997],[4.175,2.0003,1.9997],[4.225,2.0003,1.9997],[4.275,2.0002,1.9997],[4.325,2.0002,1.9998],[4.375,2.0003,1.9997],[4.425,2.0003,1.9997],[4.475,2.0002,1.9997],[4.525,2.0002,1.9997],[4.575,2.0003,1.9997],[4.625,2.0002,1.9997],[4.675,2.0002,1.9998],[4.725,1.9968,2.0171],[4.775,2.0002,2.0497],[4.825,1.9996,2.0243],[4.875,2.0042,2.0875],[4.925,2.0023,2.1472],[4.975,1.9974,2.1534],[5.025,2.0011,2.1773],[5.075,2.0157,2.2083],[5.125,2.0059,2.2387],[5.175,1.9993,2.2736],[5.225,1.9959,2.308],[5.275,2.0002,2.3497],[5.325,1.9961,2.3643],[5.375,2.0041,2.4368],[5.425,2.0021,2.4473],[5.475,1.9968,2.4546],[5.525,2.0231,2.5023],[5.575,2.078,2.5457],[5.625,2.121,2.5573],[5.675,2.1714,2.6059],[5.725,2.2291,2.6418],[5.775,2.272,2.6678],[5.825,2.3207,2.7104],[5.875,2.3781,2.7325],[5.925,2.4216,2.7551],[5.975,2.4726,2.7696],[6.025,2.5207,2.8104],[6.075,2.571,2.8638],[6.125,2.6359,2.8926],[6.175,2.6717,2.905],[6.225,2.7335,2.9885],[6.275,2.7779,2.982],[6.325,2.8873,3.0349],[6.375,2.8971,3.0677],[6.425,2.9259,3.0766],[6.475,2.9726,3.0531],[6.525,3.0439,3.147],[6.575,3.0747,3.1744],[6.625,3.1249,3.1747],[6.675,3.1803,3.2317],[6.725,3.2218,3.2547],[6.775,3.2709,3.2578],[6.825,3.3214,3.2655],[6.875,3.418,3.384],[6.925,3.4315,3.3325],[6.975,3.4712,3.4063],[7.025,3.5632,3.4414],[7.075,3.6132,3.4826],[7.125,3.6208,3.4623],[7.175,3.6749,3.5247],[7.225,3.7318,3.5341],[7.275,3.7788,3.5851],[7.325,3.8514,3.6108],[7.375,3.875,3.65],[7.425,3.9291,3.6923],[7.475,4.0448,3.7252],[7.525,4.0303,3.7324],[7.575,4.1279,3.7884],[7.625,4.1863,3.8271],[7.675,4.1718,3.817],[7.725,4.2972,3.8555],[7.775,4.2707,3.8602],[7.825,4.321,3.8574],[7.875,4.4682,3.955],[7.925,4.5055,4.0],[7.975,4.5056,4.0236],[8.025,4.5989,4.0381],[8.075,4.6674,4.0989],[8.125,4.6207,4.0609],[8.175,4.6709,4.1082],[8.225,4.8257,4.1622],[8.275,4.7714,4.1557],[8.325,4.8325,4.19],[8.375,4.8852,4.242]],"cuts":{"18":[[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,22],[0.0,42],[1.0,4]],[[1.0,22],[0.0,42],[1.0,4]],[[0.667,10],[0.666,2],[0.695,2],[0.83,2],[0.667,1],[1.0,5],[0.0,42],[1.0,4]],[[0.667,10],[0.666,2],[0.695,2],[0.83,2],[0.667,1],[0.668,1],[1.0,4],[0.0,42],[1.0,4]],[[0.0,18],[0.119,1],[0.565,1],[0.666,1],[0.49,1],[0.0,42],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,22],[0.009,1],[0.002,2],[0.007,1],[0.001,1],[0.0,13],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]]],"200":[[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[1.0,68]],[[0.607,2],[0.556,2],[0.529,2],[0.992,2],[0.824,2],[1.0,58]],[[0.607,2],[0.556,2],[0.529,2],[0.992,2],[0.824,2],[1.0,58]],[[0.0,8],[0.01,2],[0.3,2],[0.666,2],[0.99,2],[1.0,52]],[[0.0,8],[0.01,2],[0.3,2],[0.666,2],[0.99,2],[1.0,52]],[[0.0,16],[0.037,2],[0.429,2],[0.659,2],[0.993,2],[1.0,44]],[[0.0,16],[0.037,2],[0.429,2],[0.659,2],[0.993,2],[1.0,44]],[[0.0,22],[0.01,2],[0.453,2],[1.0,42]],[[0.0,22],[0.01,2],[0.453,2],[1.0,42]],[[0.0,26],[0.222,2],[0.537,2],[1.0,38]],[[0.0,26],[0.222,2],[0.537,2],[1.0,38]],[[0.0,28],[0.022,2],[0.744,2],[0.955,2],[1.0,34]],[[0.0,28],[0.022,2],[0.744,2],[0.955,2],[1.0,34]],[[0.0,34],[0.277,2],[1.0,32]],[[0.0,34],[0.277,2],[1.0,32]],[[0.0,36],[0.362,2],[0.722,2],[1.0,28]],[[0.0,36],[0.362,2],[0.722,2],[1.0,28]],[[0.0,38],[0.212,2],[0.392,2],[1.0,26]],[[0.0,38],[0.212,2],[0.392,2],[1.0,26]],[[0.0,42],[0.2,2],[0.584,2],[1.0,22]],[[0.0,19],[0.003,1],[0.004,1],[0.003,1],[0.0,1],[0.003,2],[0.001,1],[0.003,2],[0.001,1],[0.003,2],[0.001,1],[0.003,2],[0.002,1],[0.003,2],[0.001,1],[0.003,1],[0.0,1],[0.008,1],[0.0,2],[0.06,1],[0.147,1],[0.737,1],[1.0,22]],[[0.0,46],[0.405,1],[0.672,1],[1.0,20]],[[0.0,47],[0.108,1],[0.64,1],[1.0,19]],[[0.0,49],[0.335,1],[1.0,18]],[[0.0,50],[0.096,1],[0.168,1],[1.0,16]],[[0.0,64],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,64],[1.0,4]],[[0.0,22],[0.001,1],[0.005,1],[0.01,1],[0.005,1],[0.004,1],[0.008,1],[0.0,12],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]],[[0.0,40],[1.0,28]]]},"teeth":[[0.8,1.34,-0.54,1.817],[1.3,1.54,-0.24,0.012],[1.4,1.5,-0.1,0.0],[1.8,1.61,0.19,0.0],[2.8,1.57,1.23,0.0]],"time":[[0,0.0,0.0],[2,0.067,-0.0],[4,0.108,-0.0],[6,0.138,0.0],[8,0.166,-0.0],[10,0.186,-0.0],[12,0.217,0.0],[14,0.229,-0.0],[16,0.267,0.0],[18,0.3,0.0],[20,0.328,-0.0],[22,0.384,-0.0],[24,0.412,0.001],[26,0.453,0.002],[28,0.47,0.004],[30,0.461,0.005],[32,0.509,0.007],[34,0.509,0.008],[36,0.509,0.008],[38,0.508,0.008],[40,0.511,0.01],[42,0.513,0.011],[44,0.513,0.012],[46,0.512,0.012],[48,0.514,0.012],[50,0.521,0.013],[52,0.527,0.016],[54,0.54,0.021],[56,0.549,0.028],[58,0.55,0.036],[60,0.603,0.048],[62,0.627,0.064],[64,0.651,0.082],[66,0.673,0.111],[68,0.667,0.146],[70,0.713,0.193],[72,0.735,0.245],[74,0.754,0.307],[76,0.76,0.367],[78,0.805,0.422],[80,0.818,0.47],[82,0.835,0.496],[84,0.84,0.51],[86,0.84,0.523],[88,0.851,0.536],[90,0.857,0.552],[92,0.859,0.559],[94,0.869,0.566],[96,0.871,0.573],[98,0.815,0.582],[100,0.901,0.608],[102,0.915,0.652],[104,0.924,0.711],[106,0.933,0.768],[108,0.933,0.816],[110,0.934,0.841],[112,0.936,0.86],[114,0.947,0.876],[116,0.954,0.891],[118,0.962,0.903],[120,0.967,0.917],[122,0.965,0.948],[124,0.931,1.027],[126,1.003,1.147],[128,1.019,1.262],[130,1.035,1.349],[132,1.037,1.41],[134,1.038,1.456],[136,1.044,1.488],[138,1.054,1.513],[140,1.057,1.537],[142,1.051,1.576],[144,1.027,1.662],[146,1.102,1.781],[148,1.111,1.917],[150,1.115,2.034],[152,1.117,2.122],[154,1.133,2.19],[156,1.133,2.257],[158,1.118,2.351],[160,1.13,2.484],[162,1.142,2.641],[164,1.151,2.798],[166,1.209,2.961],[168,1.226,3.131],[170,1.221,3.299],[172,1.233,3.465],[174,1.234,3.631],[176,1.248,3.802],[178,1.308,3.962],[180,1.316,4.129],[182,1.319,4.294],[184,1.321,4.462],[186,1.325,4.617],[188,1.333,4.785],[190,1.333,4.936],[192,1.333,5.093],[194,1.336,5.246],[196,1.34,5.39],[198,1.345,5.527],[200,1.352,5.66]]};
-const diagram=q('#rsDiagram'),acts=qa('#research [data-act]'),grant=q('.rsGrant'),heading=q('.rsHeading h2');
-const railGrant=grant.innerHTML,railTitle=heading.textContent;
-const duration=[9,9,10,12,13,11,11,10,12,14],n=copy.length;
+const diagram=q('#rsDiagram'),acts=qa('#research [data-act]'),projects=qa('.rsFunding button'),cards=qa('.rsModels article');
+const isStudy=i=>i>=6&&i<=8;
+const successor=i=>i===5?9:i+1;
+const duration=[9,9,10,12,13,11,11,10,12,18,8],n=copy.length;
 let index=-1,elapsed=0,playing=!reduce.matches,frame=0,last=0,renderer=null,attempted=false,heel=1,shoulder=1;
-let sample=0;
+let sample=0,manualDepth=false;
 const sceneButton=q('#rsDetail'),nextButton=q('#rsNext'),proof=q('#rsEvidence');
-const buttons=copy.map(([name],i)=>{
- const el=document.createElement('button');el.textContent=name;el.onclick=()=>jump(i);
- chapters.append(el);return el
+const buttons=qa('#rsChapters button'),more=q('#rsMore');
+let expanded=-1;
+function disclose(project){
+ expanded=project;
+ more.hidden=project===-1;
+ projects.forEach((button,k)=>{
+  button.setAttribute('aria-expanded',k===project?'true':'false');
+  button.querySelector('span').textContent=k===project?'收起':'展开'
+ });
+ if(more.hidden){more.classList.remove('river');return}
+ cards.forEach((card,k)=>card.hidden=project===0?k===2:k!==2);
+ more.classList.toggle('river',project===1);
+ q('.rsMethods').hidden=project!==1;
+ appear(more)
+}
+buttons.forEach(b=>b.onclick=()=>navigate(+b.dataset.phase));
+projects.forEach((b,k)=>b.onclick=()=>{
+ if(expanded===k){disclose(-1);return}
+ disclose(k);
+ if((index<5)!==(k===0)||index===10){
+  if(reduce.matches)jump(+b.dataset.project);
+  else {playing=true;enter(+b.dataset.project,0);refresh()}
+ }
+});
+qa('[data-design]').forEach(b=>b.onclick=()=>navigate(+b.dataset.design));
+more.addEventListener('click',e=>{
+ if(e.target.closest('[data-open]')){playing=false;controls()}
+},true);
+root.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&expanded!==-1&&!dialog.open){
+  projects[expanded].focus();disclose(-1)
+ }
 });
 const ease=x=>{const a=Math.max(0,Math.min(1,x));return a*a*(3-2*a)};
 const interp=(a,b,r)=>a+(b-a)*r;
@@ -3204,12 +3329,44 @@ function sampleAt(r){
  if(index===6)return Math.min(13,Math.floor(15*r));
  if(index===7)return +(r>=.24);
  if(index===8)return +(r>=.36);
- if(index===9)return r<.23?0:r<.55?2:3;
+ if(index===9)return r<.34?0:r<.64?2:3;
  return 0
+}
+// The three demonstrated designs have separate runs. Only interpolate geometry;
+// show the recorded metrics when the chosen run is fully in view.
+function toothState(r){
+ const base=[.30,1.35,0,5.66];
+ const choice=index===10?3:sample;
+ const row=hydro.teeth[choice];
+ const [previous,from]=choice===0?[base,.06]:choice===2?[hydro.teeth[0],.34]:choice===3?[hydro.teeth[2],.64]:[row,0];
+ const progress=index===10||manualDepth?1:ease((r-from)/.14);
+ const amount=v=>v===0?0:Math.min(1,Math.sqrt(v/5.66));
+ return {progress,d:interp(previous[0],row[0],progress),pit:interp(previous[1],row[1],progress),loss:interp(amount(previous[3]),amount(row[3]),progress)}
+}
+function toothReadout(r){
+ const state=toothState(r),ready=state.progress>=1;
+ const key=sample+'-'+ready;
+ if(lastChart===key)return;lastChart=key;
+ press([...proof.firstChild.children],ready?sample:-1);
+ const [d,pit,margin,loss]=hydro.teeth[sample];
+ const read=proof.lastChild;
+ read.innerHTML=!ready?['在底板临水侧加齿','调整齿深','继续加深，检查板下失土','再加深 0.4 m，比较齿底与坑底','调整齿深'][sample]:
+ '齿底比坑底<b class="'+(margin<0?'over':'')+'">'+(margin<0?'高 ':'低 ')+Math.abs(margin).toFixed(2)+' m</b> · '+(loss?'净流失 '+loss+' m³':'未检出净流失');
+ q('#rsText').textContent=[
+  '从底板临水侧向下加一道齿，挡住通往板底的掏蚀路径。总深 0.8 m 时，水流还能绕过齿底，板下仍有土流失。',
+  '总深增加到 1.3 m 后，板下只剩少量净流失。此时齿底仍高于齿前冲坑的坑底。',
+  '总深 1.4 m 时，虽然板下未检出净流失，齿前的冲坑却已深达 1.50 m。再把防冲齿向下延伸 0.4 m，会怎样？',
+  '总深 1.8 m 时，齿前仍有 1.61 m 深的冲坑，但齿底已伸到坑底以下，板下未检出净流失。兼顾开挖深度，本算例选用这一档。',
+  '总深 2.8 m 时，齿底低于坑底 1.23 m。与 1.8 m 方案相比，两者均未检出板下净流失，这一档还需多挖 1 m。'
+ ][sample]
 }
 function riverEvidence(){
  proof.replaceChildren();
- if(index===5)return;
+ if(index===5||index===10){
+  const link=document.createElement('button');
+  link.className='rsLink';link.textContent='看水槽验证与板下剖面 →';link.onclick=()=>navigate(6);
+  proof.append(link);return
+ }
  if(index===6){
   proof.innerHTML='<div class="rsStat">平均绝对误差 <b>5.25 mm</b></div>';return
  }
@@ -3218,7 +3375,7 @@ function riverEvidence(){
  values.forEach((value,j)=>{
   const el=document.createElement('button');el.textContent=value;
   el.onclick=()=>{
-   playing=false;sample=j;elapsed=duration[index]*(index===9?[.12,.2,.42,.76,.92][j]:j?.8:.1);
+   playing=false;manualDepth=index===9;sample=j;elapsed=duration[index]*(index===9?[.12,.2,.42,.76,.92][j]:j?.8:.1);
    controls();draw()
   };
   proof.firstChild.append(el)
@@ -3345,52 +3502,59 @@ function readout(){
  '道床附加沉降 <b class="'+(v>7?'over':'')+'">'+v.toFixed(2)+' mm</b>　'+(v>7?'超出':'低于')+'目标 '+Math.abs(v-7).toFixed(2)+' mm';
 }
 function enter(i,t){
- const wasRail=index<5;
- index=i;elapsed=t;heel=shoulder=+(t>0);
+
+ manualDepth=false;index=i;elapsed=t;heel=shoulder=+(t>0);
  const water=i>=5;
  sample=sampleAt(t/duration[i]);
  diagram.replaceChildren();
  lastChart='';
- if(water===wasRail||!grant.dataset.ready){
-  grant.dataset.ready='1';
-  grant.innerHTML=water?'四川省交通科技项目':railGrant;
-  heading.textContent=water?'水流掏空墙脚，怎样保住路基？':railTitle;
-  press(acts,+water);
-  buttons.forEach((b,k)=>b.hidden=(k>=5)!==water)
- }
+ const act=i<4?0:i===4?1:2;
+ projects.forEach((b,k)=>b.setAttribute('aria-pressed',i===10||k===+water?'true':'false'));
+ press(acts,i===10?-1:act);
+ cards.forEach((card,k)=>card.classList.toggle('current',i===10||k===act));
+ const study=isStudy(i);
+ if(expanded>=0&&i!==10&&expanded!==+water)disclose(-1);
  const [name,title,body,next,detail,legend]=copy[i];
  stage.setAttribute('aria-label',legend+'。'+title);
- q('#rsStep').textContent=(i%5+1)+' / 5　'+name;
+ q('#rsStep').textContent=study?'模型验证　·　'+name:i===10?'两个项目　·　同一座挡墙':['01 结构本体','02 结构上部','03 结构下部'][act]+'　·　'+name;
  q('#rsTitle').textContent=title;q('#rsText').textContent=body;
  nextButton.textContent=next+' →';sceneButton.textContent=detail+' ↗';
  q('#rsLegend').textContent=legend;
- buttons.forEach((el,k)=>{if(k===i)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});
+ buttons.forEach((el,k)=>{if(k===act)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current')});
  evidence();controls()
 }
-function jump(i){playing=false;enter(i,[1.25,8.3,2.6,10,12,9.2,7,8,10,12][i]);draw()}
-acts.forEach(b=>b.onclick=()=>{
- const start=+b.dataset.act;
- if(reduce.matches)jump(start);
- else {playing=true;enter(start,0);refresh()}
-});
-function replay(){playing=true;enter(0,0);refresh()}
-play.onclick=()=>{if(index===n-1&&elapsed>=duration[index]){replay();return}playing=!playing;controls();refresh()};
+function jump(i){playing=false;enter(i,[1.25,8.3,2.6,10,12,10,7,8,10,15,8][i]);draw()}
+function navigate(i){
+ disclose(-1);
+ if(reduce.matches)jump(i);
+ else {playing=true;enter(i,0);refresh()}
+}
+for(const b of acts)b.onclick=()=>navigate(+b.dataset.act);
+function replay(){disclose(-1);playing=true;enter(0,0);refresh()}
+play.onclick=()=>{if(index===n-1&&elapsed>=duration[index]){replay();return}if(index===9&&manualDepth){manualDepth=false;elapsed=0;lastChart=''}playing=!playing;controls();refresh()};
 q('#rsReplay').onclick=replay;
-nextButton.onclick=()=>{if(index===n-1)replay();else if(playing){enter(index+1,0);draw()}else jump(index+1)};
+nextButton.onclick=()=>{if(index===n-1)replay();else navigate(successor(index))};
 sceneButton.onclick=()=>{
  playing=false;controls();
  if(index===5){q('#tourStart').click();return}
  const key=index>=6?'water':index===0||index===4?'rail':'wall';
- const actions=[['tab0','rail0'],['tab0'],['tab0','preset3'],['tab2','round1','heel'+heel,'amp3'],['tab2','rail'+shoulder],null,['tab3','cs'+sample],['tab0'],['tab1','time'+(sample?4:0),'focus5'],['tab2','tooth'+(4-sample)]][index];
+ const actions=[['tab0','rail0'],['tab0'],['tab0','preset3'],['tab2','round1','heel'+heel,'amp3'],['tab2','rail'+shoulder],null,['tab3','cs'+sample],['tab0'],['tab1','time'+(sample?4:0),'focus5'],['tab2','tooth'+(4-Math.max(0,sample))],['tab2','tooth1']][index];
  railEntry={key,actions};openResearch(key).finally(()=>{railEntry=null})
 };
 function draw(){
  const r=elapsed/duration[index];
- buttons.forEach((el,k)=>el.style.setProperty('--progress',(k<index?100:k===index?r*100:0)+'%'));
- if(index>=6){riverChart(r);return}
+ const part=index<4?0:index===4?1:2;
+ const progress=part===0?(index+r)/4:part===1?r:index===5?.32*r:index===9?.32+.5*r:index===10?.82+.18*r:.32;
+ buttons.forEach((el,k)=>el.style.setProperty('--progress',(k<part?100:k===part?100*progress:0)+'%'));
+ if(isStudy(index)){riverChart(r);return}
+ if(index===9){
+  if(!manualDepth)sample=sampleAt(r);
+  if(!renderer){riverChart(r);return}
+  toothReadout(r);
+ }
  if(renderer)renderer(index,r);
  else {
-  const im=q('#research [data-open="'+(index===5?'water':index===0||index===4?'rail':'wall')+'"] img');
+  const im=q('#research [data-open="'+(index>=5?'water':index===0||index===4?'rail':'wall')+'"] img');
   q('#rsPhoto').style.backgroundImage='url("'+(im.dataset.defer||im.src)+'")';
  }
 }
@@ -3402,7 +3566,7 @@ function tick(now){
  if((index===3||index===4)&&previous<duration[index]*.52&&elapsed>=duration[index]*.52){heel=shoulder=1;readout()}
  if(elapsed>=duration[index]){
   if(index===n-1){elapsed=duration[index];playing=false;controls()}
-  else enter(index+1,0)
+  else enter(successor(index),0)
  }
  draw();if(playing)frame=requestAnimationFrame(tick)
 }
@@ -3410,8 +3574,9 @@ function refresh(){
  cancelAnimationFrame(frame);last=0;if(!active())return;
  if(!attempted){attempted=true;try{renderer=makeRailScene(window.THREE)}catch(err){console.warn('线路图使用静态预览',err);canvas.hidden=true}}
  if(index<0){
-  const water=new URLSearchParams(location.search).get('project')==='water';
-  enter(water?5:0,playing?0:water?9.2:1.25)
+  const target=new URLSearchParams(location.search).get('project');
+  const start=target==='water'?5:target==='tooth'?9:0;
+  if(playing)enter(start,0);else jump(start)
  }
  draw();if(playing)frame=requestAnimationFrame(tick)
 }
@@ -3546,17 +3711,34 @@ function makeRailScene(T){
     gl_FragColor=vec4(c,1.);
    }`
  });
- const voidShape=[[-15.6,-2.2],[13,-2.2],[13,-.05],[6,-.04],[4,-.22],[2.5,-.67],[1.25,-1.16],[.46,-1.33],[-.12,-1.19],[-.63,-.83],[-1.07,-.35],[-1.24,0],[-15.6,0]];
- profile(channel,voidShape,-4.9,4.9,0xc68e54);
- profile(channel,[[13,1.06],[-.29,1.06],[-.29,.3],[0,.3],[0,0],[-1.24,0],...voidShape.slice(2,12).reverse()],4.899,4.9,underWater);
- profile(channel,[[13,-2.2],[-15.6,-2.2],[-15.6,-2.7],[13,-2.7]],-4.9,4.9,0x9e643f);
- box(channel,underWater,0,.505,12.995,9.80,1.11,.01);
- const trace=new T.BufferGeometry().setFromPoints(voidShape.slice(2,-1).map(([z,y])=>V(4.92,y,z)));
- // The first five seconds of the cutaway reveal the approaching scour front.
- const bankProfiles=[channel.children[0],channel.children[1],{geometry:trace}].map(o=>{
-  const pos=o.geometry.attributes.position;
-  return {pos,y:Array.from({length:pos.count},(_,i)=>pos.getY(i))}
+ const voidShape=[[-15.6,-2.85],[13,-2.85],[13,-.05],[6,-.04],[4,-.22],[2.5,-.67],[1.25,-1.16],[.46,-1.33],[-.12,-1.19],[-.63,-.83],[-1.07,-.35],[-1.24,0],[-15.6,0]];
+ const bedSection=profile(channel,voidShape,-4.9,4.9,0xc68e54);
+ const waterSection=new T.BufferGeometry(),sectionLine=voidShape.slice(2,-1);
+ const strip=[],faces=[];
+ sectionLine.forEach(([z,h],j)=>{
+  strip.push(4.927,h,z,4.927,0,z);
+  if(j){const a=2*j;faces.push(a-2,a-1,a,a,a-1,a+1)}
  });
+ waterSection.setAttribute('position',new T.Float32BufferAttribute(strip,3));waterSection.setIndex(faces);
+ shape(channel,waterSection,underWater);
+ box(channel,underWater,4.925,.53,6.5,.003,1.06,13);
+ box(channel,underWater,4.925,.68,-.145,.003,.76,.29);
+ profile(channel,[[13,-2.85],[-15.6,-2.85],[-15.6,-3.15],[13,-3.15]],-4.9,4.9,0x9e643f);
+ box(channel,underWater,0,.505,12.995,9.80,1.11,.01);
+ const trace=new T.BufferGeometry().setFromPoints(voidShape.slice(2,-1).map(([z,y])=>V(4.935,y,z)));
+ // The first five seconds of the cutaway reveal the approaching scour front.
+ const bankProfiles=[bedSection,{geometry:waterSection},{geometry:trace}].map(o=>{
+  const pos=o.geometry.attributes.position;
+  return {pos,z0:Array.from({length:pos.count},(_,i)=>pos.getZ(i)),y:Array.from({length:pos.count},(_,i)=>pos.getY(i))}
+ });
+ // D is measured from the top of the 0.30 m slab. The front end is a section cut.
+ const tooth=group(channel);
+ const toothFace=box(tooth,0xf79b28,0,-.5,-.15,9.8,1,.3);
+ const cap=box(tooth,0xff9e17,4.951,-.5,-.15,.018,1,.3);
+ for(const piece of [toothFace,cap]){
+  const edge=new T.EdgesGeometry(cube);
+  piece.add(new T.LineSegments(edge,new T.LineBasicMaterial({color:0x854310})))
+ }
  const gravel=new T.DodecahedronGeometry(1),silt=group(channel);
  const sedimentDots=Array.from({length:90},(_,i)=>{
   const m=shape(silt,gravel,i%3?0x966738:0xecd0a1);
@@ -3689,6 +3871,7 @@ function makeRailScene(T){
  function marker(i,text,x,y,z,line=32){
   const el=labels[i],p=V(x,y,z).project(cam);
   el.textContent=text;el.style.display='block';
+  el.classList.toggle('tooth',i===2);
   const left=W*(1+p.x)*.5,top=H*(1-p.y)*.5;
   const size=Math.min(line,Math.max(6,top-36));
   el.style.cssText='left:'+Math.max(50,Math.min(W-50,left))+'px;top:'+(top-size)+'px;--stem:'+size+'px';
@@ -3715,22 +3898,46 @@ function makeRailScene(T){
   if(!W||!H)return;
   for(const el of labels)el.style.display='none';
   let separation=0;
-  const flood=i===5;
+  const flood=i===5||i>=9;
   water.visible=i===0||i===1&&r<.37||flood;
   water.position.y=i===1?-20*ease((r-.10)/.30):0;
-  stream.uniforms.time.value=(i===1?9:0)+elapsed;
+  stream.uniforms.time.value=(i===1?9:i===9?11:i===10?29:0)+elapsed;
   surface.geometry=flood?cutGeo:riverGeo;surface.position.x=flood?-75.1:0;
   channel.visible=flood;
+  const showing=i>=9;
+  const state=showing?toothState(i===10?1:r):null;
+  tooth.visible=showing&&state.d>.301;
   if(flood){
-   const erosion=.03+.97*ease((r-.35)/.5);
-   for(const {pos,y} of bankProfiles){
-    y.forEach((h,k)=>{if(h<0&&h>-2)pos.setY(k,h*erosion)});
+   const erosion=showing?1:.03+.97*ease((r-.35)/.5);
+   for(const {pos,y,z0} of bankProfiles){
+    y.forEach((h,k)=>{
+     if(h>=0||h<=-2)return;
+     const z=z0[k];
+     if(Math.abs(z+.63)<.01)pos.setZ(k,showing?interp(-.283,z,state.loss):z);
+     let level=h*(1.05/1.33)*erosion;
+     if(showing){
+      const height=state.pit-.30;
+      level=h*height/1.33;
+      if(z<0){
+       const exposure=Math.max(0,1+z/.32);
+       level=interp(-height*exposure*1.46,level,state.loss)
+      }
+      if(z>.4&&z<.5)level=-height;
+     }
+     pos.setY(k,level)
+    });
     pos.needsUpdate=true
    }
-   silt.visible=r>.39;
+   if(showing){
+    const h=Math.max(.001,state.d-.30);
+    tooth.scale.y=h;
+   }
+   silt.visible=showing||r>.39;
    for(const {m,z,offset,speed} of sedimentDots){
-    const t=(elapsed*speed+offset)%1;
-    m.position.set(4.93,-erosion*(1.03+.13*Math.sin(8*z))+.95*t+.18*Math.sin(t*7+z*6),.04+z*1.16+t*t*1.85);
+    const t=(stream.uniforms.time.value*speed+offset)%1;
+    const loss=state?.loss??1;
+    const depth=state?state.pit-.3:erosion*1.05;
+    m.position.set(4.93,-depth*(.78+.1*Math.sin(8*z))+.95*t+.13*Math.sin(t*7+z*6),.10+z*1.16+t*t*1.85-.57*loss*(1-t));
     m.visible=t<.83
    }
   }
@@ -3770,7 +3977,10 @@ function makeRailScene(T){
   if(flood){
    const end=[0,4.2,-6.96,63,27,15*(W/H<1.45?1.23:1)];
    const mid=[.5,3.4,-1.9,48,18,14.8];
-   if(r<.29)mixScene(end,mid,ease(r/.29));
+   const scour=[3.45,.8,.30,66,10,7.2],detail=[4.72,-.31,.32,83,5,4.55];
+   if(i===9)mixScene(scour,detail,ease(r/.19));
+   else if(i===10)mixScene(detail,[.6,2.35,-2.95,68,14,14.3],ease(r/.66));
+   else if(r<.29)mixScene(end,mid,ease(r/.29));
    else mixScene(mid,[3.45,.8,.30,66,10,7.2],ease((r-.29)/.55))
   }else if(i===0){
    const t=ease((r-.14)/.86);
@@ -3798,9 +4008,20 @@ function makeRailScene(T){
   }
   concrete.color.set(i===0||i===1&&r<.4?0x78b8ec:0xb9e0fb);
   gl.render(scene,cam);
+  if(showing){
+   if(i===10&&r>.52){
+    marker(0,'路肩 2 m',4.8,6.36,-1.6,23);
+    marker(1,'扶壁挡墙',-3.45,3.1,-.28,30);
+    marker(2,'防冲齿',4.94,-1.12,-.15,25)
+   }else{
+    marker(0,'冲坑',4.91,.30-state.pit,.74,33);
+    if(tooth.visible)marker(2,'防冲齿',4.96,-.34*(state.d-.3),-.15,65);
+    marker(1,state.loss>.4?'板下掏蚀':'板下支承',4.94,state.loss>.4?-.39:-.16,-1.55,25)
+   }
+  }
   if(i===5&&r>.43){
    marker(0,'临水侧底板',4.9,.22,-.55,49);
-   if(r>.62)marker(1,'冲刷坑',4.9,-1.22*(.03+.97*ease((r-.35)/.5)),1.10,30)
+   if(r>.62)marker(1,'冲刷坑',4.9,-.98*(.03+.97*ease((r-.35)/.5)),1.10,30)
   }
   if(i===0&&r>.37)marker(0,'挡墙支护段',0,4.8,-.28,42);
   if(i===1&&r>.66){marker(0,'扶壁',-3.2,5.1,-.9,46);marker(1,'底板',2.9,.27,-1.9,30)}
